@@ -1,5 +1,8 @@
 public class Prestamo {
 
+    public static final int DIAS_MAXIMOS_PRESTAMO = 15;
+    public static final double MULTA_POR_DIA = 0.25;
+
     private Libro l;
     private Socio s;
     private int d;
@@ -26,8 +29,8 @@ public class Prestamo {
     public double calc(int hoy) {
         int x = hoy - d;
         double m = 0;
-        if (x > 15) {
-            m = (x - 15) * 0.25;
+        if (x > DIAS_MAXIMOS_PRESTAMO) {
+            m = (x - 15) * MULTA_POR_DIA;
             if (m > 5) {
                 m = 5;
             }

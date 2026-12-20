@@ -79,7 +79,7 @@ public class Biblioteca {
         return m;
     }
 
-    public boolean esNovedad(Libro l) {
+    public boolean ANYO_NOVEDAD(Libro l) {
         return l.getAnyo() >= 2025;
     }
 
@@ -117,7 +117,7 @@ public class Biblioteca {
         System.out.println("Multas pendientes: " + total);
         System.out.println("--- Novedades disponibles ---");
         for (Libro l : libros) {
-            if (esNovedad(l) && !l.isPrestado()) {
+            if (ANYO_NOVEDAD(l) && !l.isPrestado()) {
                 System.out.println(l.getT() + " (" + l.getAutor() + ", " + l.getAnyo() + ")");
             }
         }
